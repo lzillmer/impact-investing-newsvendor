@@ -347,8 +347,8 @@ else:
     col1, col2 = st.columns(2)
 
     with col1:
-        st.metric("Optimal Q*", f"{best_row['Q']:,.0f}")
-        st.metric("Expected Profit", f"{best_row['E_profit']:,.0f}")
+        st.metric("Optimal Q*", f"${best_row['Q']:,.0f}")
+        st.metric("Expected Profit", f"${best_row['E_profit']:,.0f}")
         st.metric("Expected Impact", f"{best_row['E_impact']:,.0f}")
         st.metric("Expected Total Score", f"{best_row['E_total_score']:,.0f}")
 
@@ -589,3 +589,4 @@ with st.expander("🔍 **Interpretation of table**"):
         to moderate changes in assumptions.
         """
     )
+
